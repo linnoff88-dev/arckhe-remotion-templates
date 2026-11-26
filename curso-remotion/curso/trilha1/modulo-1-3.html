@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Módulo 1.3 · spring &amp; composição | Remotion</title>
+<title>Módulo 1.3 · spring &amp; composiçêo | Remotion</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
     tailwind.config = {
@@ -90,7 +90,7 @@
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Recursos</span></a>
-<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Combinação</span></a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Combinaçêo</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Projetos</span></a>
 <button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
@@ -112,7 +112,7 @@
 <header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">MÓDULO 1.3</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">🌊 spring &amp; composição</h1>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">🌊 spring &amp; composiçêo</h1>
 <p class="text-lg text-neutral-400 max-w-3xl">O <code>spring()</code> simula física de mola para animações com vida própria. <code>Sequence</code> e <code>AbsoluteFill</code> empilham cenas em camadas. Juntos, formam a base de todo projeto da Trilha 4.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">6</div><div class="text-xs text-neutral-400">Tópicos</div></div>
@@ -157,16 +157,16 @@
 <!-- Seta da curva para caixa -->
 <path d="M702,100 L748,100" fill="none" marker-end="url(#m13-ah)" opacity="0.6" stroke="#34d399" stroke-width="1.8"></path>
 <!-- Label embaixo -->
-<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle" x="380" y="210">damping baixo → mais oscilação (overshoot pronunciado)</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle" x="380" y="210">damping baixo → mais oscilaçêo (overshoot pronunciado)</text>
 </svg>
 </div>
 <!-- TÓPICO 1 -->
 <section class="mb-16" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">🌊 spring() — simulação de mola</h2>
+<h2 class="text-2xl font-bold">🌊 spring() — simulaçêo de mola</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">O <code class="text-emerald-400">spring()</code> não recebe um inputRange e outputRange — ele <strong>simula física</strong>. Dado o frame atual e o fps, calcula um valor que parte de 0, vai em direção a 1, <strong class="text-emerald-400">passa um pouco de 1 (overshoot)</strong> e depois assenta. É esse bounce que dá vida à animação.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">O <code class="text-emerald-400">spring()</code> nêo recebe um inputRange e outputRange — ele <strong>simula física</strong>. Dado o frame atual e o fps, calcula um valor que parte de 0, vai em direçêo a 1, <strong class="text-emerald-400">passa um pouco de 1 (overshoot)</strong> e depois assenta. É esse bounce que dá vida à animaçêo.</p>
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center"><span class="mr-2">🎯</span> Chamada mínima</h3>
 <pre class="font-mono text-sm text-neutral-300 overflow-x-auto leading-relaxed"><span class="text-purple-400">import</span> { spring, useCurrentFrame, useVideoConfig } <span class="text-purple-400">from</span> <span class="text-emerald-400">"remotion"</span>;
@@ -183,7 +183,7 @@
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">📊</span> spring() vs interpolate() — saídas diferentes</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
 <li><strong class="text-blue-300">interpolate:</strong> você controla cada keyframe; movimento é previsível e exato.</li>
-<li><strong class="text-blue-300">spring:</strong> você define a física; o movimento emerge da simulação com naturalidade.</li>
+<li><strong class="text-blue-300">spring:</strong> você define a física; o movimento emerge da simulaçêo com naturalidade.</li>
 <li>O spring retorna um valor ≈ 0→1, mas <strong>pode ultrapassar 1</strong> antes de assentar — isso é o overshoot.</li>
 </ul>
 </div>
@@ -191,7 +191,7 @@
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">Entrada</div><div class="text-xs text-neutral-400">frame + fps</div></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">Saída</div><div class="text-xs text-neutral-400">≈ 0 → 1</div></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">Overshoot</div><div class="text-xs text-neutral-400">Ultrapassa 1 brevemente</div></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">Física</div><div class="text-xs text-neutral-400">Simulação de mola</div></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">Física</div><div class="text-xs text-neutral-400">Simulaçêo de mola</div></div>
 </div>
 </section>
 <!-- TÓPICO 2 -->
@@ -200,28 +200,28 @@
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">⚙️ config: damping, stiffness e mass</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">O comportamento da mola é ajustado pelo objeto <code class="text-emerald-400">config</code>. Três parâmetros principais: <strong>damping</strong> (amortecimento), <strong>stiffness</strong> (rigidez) e <strong>mass</strong> (peso). Combinando os três, você vai de um pop rápido a uma oscilação longa e suave.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">O comportamento da mola é ajustado pelo objeto <code class="text-emerald-400">config</code>. Três parâmetros principais: <strong>damping</strong> (amortecimento), <strong>stiffness</strong> (rigidez) e <strong>mass</strong> (peso). Combinando os três, você vai de um pop rápido a uma oscilaçêo longa e suave.</p>
 <!-- Timeline de parâmetros -->
 <div class="space-y-4 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center text-emerald-400 font-bold text-sm">D</div>
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
-<h4 class="font-semibold text-white mb-2">damping — amortecimento <span class="text-neutral-500 font-normal text-sm">(padrão: 10)</span></h4>
-<p class="text-neutral-300 text-sm"><strong>Alto (ex.: 200)</strong>: sem overshoot, movimento direto como um CSS ease-out. <strong>Baixo (ex.: 5)</strong>: muita oscilação, efeito "trampolim".</p>
+<h4 class="font-semibold text-white mb-2">damping — amortecimento <span class="text-neutral-500 font-normal text-sm">(padrêo: 10)</span></h4>
+<p class="text-neutral-300 text-sm"><strong>Alto (ex.: 200)</strong>: sem overshoot, movimento direto como um CSS ease-out. <strong>Baixo (ex.: 5)</strong>: muita oscilaçêo, efeito "trampolim".</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center text-emerald-400 font-bold text-sm">S</div>
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
-<h4 class="font-semibold text-white mb-2">stiffness — rigidez <span class="text-neutral-500 font-normal text-sm">(padrão: 100)</span></h4>
+<h4 class="font-semibold text-white mb-2">stiffness — rigidez <span class="text-neutral-500 font-normal text-sm">(padrêo: 100)</span></h4>
 <p class="text-neutral-300 text-sm"><strong>Alto (ex.: 300)</strong>: movimento mais rápido e agressivo. <strong>Baixo (ex.: 40)</strong>: movimenta-se mais devagar, mola "frouxa".</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center text-emerald-400 font-bold text-sm">M</div>
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
-<h4 class="font-semibold text-white mb-2">mass — peso <span class="text-neutral-500 font-normal text-sm">(padrão: 1)</span></h4>
-<p class="text-neutral-300 text-sm"><strong>Alto (ex.: 3)</strong>: "objeto pesado", movimento lento com mais oscilação. <strong>Baixo (ex.: 0.5)</strong>: objeto leve, resolve rápido.</p>
+<h4 class="font-semibold text-white mb-2">mass — peso <span class="text-neutral-500 font-normal text-sm">(padrêo: 1)</span></h4>
+<p class="text-neutral-300 text-sm"><strong>Alto (ex.: 3)</strong>: "objeto pesado", movimento lento com mais oscilaçêo. <strong>Baixo (ex.: 0.5)</strong>: objeto leve, resolve rápido.</p>
 </div>
 </div>
 </div>
@@ -241,7 +241,7 @@
 </div>
 <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">damping alto</div><div class="text-xs text-neutral-400">Sem bounce</div></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">damping baixo</div><div class="text-xs text-neutral-400">Muita oscilação</div></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">damping baixo</div><div class="text-xs text-neutral-400">Muita oscilaçêo</div></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">stiffness</div><div class="text-xs text-neutral-400">Velocidade da mola</div></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">mass</div><div class="text-xs text-neutral-400">Peso do objeto</div></div>
 </div>
@@ -257,7 +257,7 @@
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
 <h4 class="font-bold text-emerald-400 mb-4">✓ Use spring() quando…</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Elemento "pula" para a posição — ícone, badge, card de entrada.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Elemento "pula" para a posiçêo — ícone, badge, card de entrada.</span></li>
 <li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Você quer overshoot natural sem definir keyframes manualmente.</span></li>
 <li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Scale de 0→1 com bounce (logo aparecendo).</span></li>
 </ul>
@@ -266,19 +266,19 @@
 <h4 class="font-bold text-blue-400 mb-4">↔ Use interpolate() quando…</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
 <li class="flex items-start space-x-2"><span class="text-blue-400">→</span><span>Fade-in/out com timing exato (você sabe o frame certo).</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400">→</span><span>Cor, opacidade — valores que não devem ultrapassar um limite.</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400">→</span><span>Animação com múltiplos keyframes (hold, sequência).</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">→</span><span>Cor, opacidade — valores que nêo devem ultrapassar um limite.</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">→</span><span>Animaçêo com múltiplos keyframes (hold, sequência).</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Combine os dois!</h3>
-<p class="text-neutral-300">É muito comum usar <code>spring()</code> para a escala de entrada e <code>interpolate()</code> para a opacidade do mesmo elemento — cada um onde brilha. Não há conflito em chamar os dois no mesmo componente.</p>
+<p class="text-neutral-300">É muito comum usar <code>spring()</code> para a escala de entrada e <code>interpolate()</code> para a opacidade do mesmo elemento — cada um onde brilha. Nêo há conflito em chamar os dois no mesmo componente.</p>
 </div>
 <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">spring</div><div class="text-xs text-neutral-400">Entradas com pop</div></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">interpolate</div><div class="text-xs text-neutral-400">Timing exato</div></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">Combinação</div><div class="text-xs text-neutral-400">Sem conflito</div></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">Combinaçêo</div><div class="text-xs text-neutral-400">Sem conflito</div></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">Regra</div><div class="text-xs text-neutral-400">Física vs keyframe</div></div>
 </div>
 </section>
@@ -316,7 +316,7 @@
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">✗ O que NÃO fazer</h4>
+<h4 class="font-bold text-red-400 mb-4">✗ O que NêO fazer</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
 <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Usar <code>frame - offset</code> manualmente no componente filho — Sequence já faz isso.</span></li>
 <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Deixar de usar <code>durationInFrames</code>: o filho fica "vivo" para sempre (visível após o seu tempo).</span></li>
@@ -337,7 +337,7 @@
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">🪟 AbsoluteFill — empilhamento de camadas</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">O <code class="text-emerald-400">&lt;AbsoluteFill&gt;</code> é um div que ocupa 100% da largura e altura da composição, com <code>position: absolute</code>. Empilhado com outros AbsoluteFills, ele cria camadas — fundo, conteúdo, overlay — sem interferência de layout.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">O <code class="text-emerald-400">&lt;AbsoluteFill&gt;</code> é um div que ocupa 100% da largura e altura da composiçêo, com <code>position: absolute</code>. Empilhado com outros AbsoluteFills, ele cria camadas — fundo, conteúdo, overlay — sem interferência de layout.</p>
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-emerald-400 mb-4 flex items-center"><span class="mr-2">🎯</span> A estrutura de três camadas</h3>
 <pre class="font-mono text-sm text-neutral-300 overflow-x-auto leading-relaxed"><span class="text-purple-400">import</span> { AbsoluteFill } <span class="text-purple-400">from</span> <span class="text-emerald-400">"remotion"</span>;
@@ -359,10 +359,10 @@
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Ordem = z-index implícito</h3>
-<p class="text-neutral-300">No React, elementos irmãos com <code>position: absolute</code> e mesmo <code>z-index</code> se sobrepõem pela <strong>ordem no JSX</strong>: o último fica na frente. AbsoluteFills em sequência criam uma pilha de camadas previsível — não precisa de z-index explícito na maioria dos casos.</p>
+<p class="text-neutral-300">No React, elementos irmêos com <code>position: absolute</code> e mesmo <code>z-index</code> se sobrepõem pela <strong>ordem no JSX</strong>: o último fica na frente. AbsoluteFills em sequência criam uma pilha de camadas previsível — nêo precisa de z-index explícito na maioria dos casos.</p>
 </div>
 <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">100% × 100%</div><div class="text-xs text-neutral-400">Preenche composição</div></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">100% × 100%</div><div class="text-xs text-neutral-400">Preenche composiçêo</div></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">position: absolute</div><div class="text-xs text-neutral-400">Sem afetar layout</div></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">Ordem JSX</div><div class="text-xs text-neutral-400">= z implícito</div></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">Empilhar</div><div class="text-xs text-neutral-400">Fundo/conteúdo/overlay</div></div>
@@ -374,7 +374,7 @@
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">🎞️ Series.Sequence — cenas em fila automática</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">Com o <code class="text-emerald-400">&lt;Series&gt;</code>, você não precisa calcular manualmente o <code>from</code> de cada cena. Coloque filhos dentro de <code>&lt;Series.Sequence durationInFrames={N}&gt;</code> e o Remotion calcula os offsets automaticamente. É a base de qualquer projeto com múltiplas cenas da Trilha 4.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">Com o <code class="text-emerald-400">&lt;Series&gt;</code>, você nêo precisa calcular manualmente o <code>from</code> de cada cena. Coloque filhos dentro de <code>&lt;Series.Sequence durationInFrames={N}&gt;</code> e o Remotion calcula os offsets automaticamente. É a base de qualquer projeto com múltiplas cenas da Trilha 4.</p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <div class="flex items-center justify-between mb-3">
 <span class="text-xs font-semibold text-neutral-400 uppercase tracking-wide">Três cenas sem calcular offset</span>
@@ -405,7 +405,7 @@
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
 <h4 class="font-bold text-emerald-400 mb-4">✓ Vantagens de Series</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Offsets calculados automaticamente — adicionar cena não quebra as outras.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Offsets calculados automaticamente — adicionar cena nêo quebra as outras.</span></li>
 <li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Cada cena recebe frame local reiniciado em 0 — mesma lógica do Sequence.</span></li>
 <li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Estrutura declarativa: a ordem no JSX = a ordem no vídeo.</span></li>
 </ul>
@@ -435,7 +435,7 @@
 <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">config: damping / stiffness / mass</strong><span class="text-neutral-400"> — damping alto elimina bounce; stiffness define velocidade; mass define inércia.</span></div></div>
 <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">spring vs interpolate</strong><span class="text-neutral-400"> — spring para pop/entrada; interpolate para timing exato e opacidade. Combine os dois sem problema.</span></div></div>
 <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">Sequence</strong><span class="text-neutral-400"> — atrasa o início de um componente com <code>from</code>; frame local reinicia em 0 dentro do filho.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">AbsoluteFill</strong><span class="text-neutral-400"> — preenche 100% da composição; empilhado em camadas fundo/conteúdo/overlay pela ordem JSX.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">AbsoluteFill</strong><span class="text-neutral-400"> — preenche 100% da composiçêo; empilhado em camadas fundo/conteúdo/overlay pela ordem JSX.</span></div></div>
 <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">Series.Sequence</strong><span class="text-neutral-400"> — cenas em fila com offsets automáticos; base de todos os projetos da Trilha 4.</span></div></div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">

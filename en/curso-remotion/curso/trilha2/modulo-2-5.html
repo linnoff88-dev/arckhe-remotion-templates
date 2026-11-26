@@ -202,7 +202,7 @@
 <span class="text-xs text-neutral-500 font-mono">bokeh-circles.tsx</span>
 </div>
 <pre class="font-mono text-sm text-neutral-300 overflow-x-auto leading-relaxed"><span class="text-purple-400">const</span> t = frame / fps;
-<span class="text-neutral-500">// posição inicial baseada no índice (sem Math.random)</span>
+<span class="text-neutral-500">// posiçêo inicial baseada no índice (sem Math.random)</span>
 <span class="text-purple-400">const</span> baseX = ((i * <span class="text-blue-400">137.508</span>) % <span class="text-blue-400">100</span>);
 <span class="text-purple-400">const</span> baseY = ((i * <span class="text-blue-400">97.3</span>)  % <span class="text-blue-400">100</span>);
 <span class="text-neutral-500">// deriva suave com ondas periódicas</span>
@@ -251,14 +251,14 @@
 <span class="text-xs text-neutral-500 font-mono">gradient-shift.tsx</span>
 </div>
 <pre class="font-mono text-sm text-neutral-300 overflow-x-auto leading-relaxed"><span class="text-purple-400">const</span> t = frame / fps;
-<span class="text-neutral-500">// fases defasadas para transição suave de cores</span>
+<span class="text-neutral-500">// fases defasadas para transiçêo suave de cores</span>
 <span class="text-purple-400">const</span> phase1 = Math.<span class="text-blue-400">sin</span>(t * <span class="text-blue-400">0.3</span>) * <span class="text-blue-400">0.5</span> + <span class="text-blue-400">0.5</span>;
 <span class="text-purple-400">const</span> phase2 = Math.<span class="text-blue-400">sin</span>(t * <span class="text-blue-400">0.3</span> + <span class="text-blue-400">2</span>) * <span class="text-blue-400">0.5</span> + <span class="text-blue-400">0.5</span>;
-<span class="text-neutral-500">// rotação lenta do ângulo</span>
+<span class="text-neutral-500">// rotaçêo lenta do ângulo</span>
 <span class="text-purple-400">const</span> angle = (frame * <span class="text-blue-400">0.5</span>) % <span class="text-blue-400">360</span>;
 <span class="text-neutral-500">// render: linear-gradient(${angle}deg, ${color1}, ${color2}, ${color3})</span></pre>
 </div>
-<!-- Timeline de personalização -->
+<!-- Timeline de personalizaçêo -->
 <div class="space-y-6 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">1</span></div>
@@ -299,7 +299,7 @@
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">🖥️</span> Column mechanics</h3>
 <p class="text-neutral-300 mb-3">Each column is an array of characters. Each character's Y position is calculated from the frame to create the "falling trail" effect. The newest character is brightest; older ones gradually fade.</p>
-<pre class="font-mono text-sm text-neutral-300 overflow-x-auto leading-relaxed bg-dark-800 rounded-lg p-4"><span class="text-neutral-500">// posição y de cada caractere na coluna k</span>
+<pre class="font-mono text-sm text-neutral-300 overflow-x-auto leading-relaxed bg-dark-800 rounded-lg p-4"><span class="text-neutral-500">// posiçêo y de cada caractere na coluna k</span>
 <span class="text-purple-400">const</span> speed = <span class="text-blue-400">1</span> + (k * <span class="text-blue-400">7</span> % <span class="text-blue-400">3</span>);   <span class="text-neutral-500">// 1, 2 ou 3 (determinístico)</span>
 <span class="text-purple-400">const</span> headY = (frame * speed * charH) % (height + trailLength);
 <span class="text-purple-400">const</span> charOpacity = <span class="text-blue-400">interpolate</span>(j, [<span class="text-blue-400">0</span>, trailLength], [<span class="text-blue-400">0.9</span>, <span class="text-blue-400">0</span>]);</pre>

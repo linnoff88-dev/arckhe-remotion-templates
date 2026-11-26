@@ -1,4 +1,4 @@
-﻿# Remotion Templates by RVE
+ï»¿# Remotion Templates by RVE
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,24 +6,24 @@
 </div>
 
 
-A collection of 81 free, ready-to-use Remotion templates for creating programmatic videos with React. Each template is a self-contained React component that uses Remotion hooks (`useCurrentFrame`, `interpolate`, `spring`, `useVideoConfig`) â€” no CSS keyframes or external animation libraries.
+A collection of 81 free, ready-to-use Remotion templates for creating programmatic videos with React. Each template is a self-contained React component that uses Remotion hooks (`useCurrentFrame`, `interpolate`, `spring`, `useVideoConfig`) ê¢â¬â no CSS keyframes or external animation libraries.
 
 ## Curso gratuito (PT-BR)
 
-Um curso completo em portuguÃªs, no formato INEMA.CLUB, ensina a usar estes templates do zero â€” do conceito de _frame_ aos 81 recursos, atÃ© projetos completos que combinam vÃ¡rios elementos:
+Um curso completo em portuguêÂªs, no formato INEMA.CLUB, ensina a usar estes templates do zero ê¢â¬â do conceito de _frame_ aos 81 recursos, atêÂ© projetos completos que combinam vêÂ¡rios elementos:
 
-âž¡ï¸ **[Acessar o curso](./curso-remotion/index.html)** Â· 4 trilhas Â· 19 mÃ³dulos Â· 81 templates explicados.
+ê¢Å¾Â¡ê¯Â¸Â **[Acessar o curso](./curso-remotion/index.html)** êÂ· 4 trilhas êÂ· 19 mêÂ³dulos êÂ· 81 templates explicados.
 
-## Onde Ã© usado (ecossistema INEMA)
+## Onde êÂ© usado (ecossistema INEMA)
 
-Estes templates sÃ£o a **biblioteca de componentes de render** do ecossistema de vÃ­deo INEMA:
+Estes templates sêÂ£o a **biblioteca de componentes de render** do ecossistema de vêÂ­deo INEMA:
 
-- [**videoprodutor**](https://github.com/inematds/skill-videoprodutor) â€” peÃ§a oficial das **camadas 2 e 3**:
-  Text/Introâ†’Outro = texto cinÃ©tico; Charts & Data/Content Animation = ilustraÃ§Ã£o de tÃ³pico; Cinematic/Background/Transition = camada cinema.
-- [**video-plan-editor**](https://github.com/inematds/skill-video-plan-editor) â€” render nativo Remotion (roadmap):
-  archetypes por beat/`role` (`hook`â†’Intro/Title, `point`â†’Text/Charts, `broll`â†’Image/Cinematic, `cta`â†’End Card).
-- [**pixflow**](https://github.com/inematds/pixflow) â€” par complementar: o PixFlow faz o fundo cinema (parallax 2.5D), estes templates fazem o texto/dados por cima (mesmo motor Remotion).
-- Skills `remotion` / `remotion-best-practices` â€” aproveitam os 81 templates como **referÃªncia** idiomÃ¡tica.
+- [**videoprodutor**](https://github.com/inematds/skill-videoprodutor) ê¢â¬â peêÂ§a oficial das **camadas 2 e 3**:
+  Text/Introê¢â âOutro = texto cinêÂ©tico; Charts & Data/Content Animation = ilustraêÂ§êÂ£o de têÂ³pico; Cinematic/Background/Transition = camada cinema.
+- [**video-plan-editor**](https://github.com/inematds/skill-video-plan-editor) ê¢â¬â render nativo Remotion (roadmap):
+  archetypes por beat/`role` (`hook`ê¢â âIntro/Title, `point`ê¢â âText/Charts, `broll`ê¢â âImage/Cinematic, `cta`ê¢â âEnd Card).
+- [**pixflow**](https://github.com/inematds/pixflow) ê¢â¬â par complementar: o PixFlow faz o fundo cinema (parallax 2.5D), estes templates fazem o texto/dados por cima (mesmo motor Remotion).
+- Skills `remotion` / `remotion-best-practices` ê¢â¬â aproveitam os 81 templates como **referêÂªncia** idiomêÂ¡tica.
 
 ## Live Demos
 

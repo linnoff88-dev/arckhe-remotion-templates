@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Módulo 3.1 · Timing &amp; Sincronização | Remotion</title>
+<title>Módulo 3.1 · Timing &amp; Sincronizaçêo | Remotion</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
     tailwind.config = {
@@ -90,7 +90,7 @@
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Recursos</span></a>
-<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10" href="index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Combinação</span></a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10" href="index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Combinaçêo</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Projetos</span></a>
 <button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
@@ -112,7 +112,7 @@
 <header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MÓDULO 3.1</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">⏱️ Timing &amp; Sincronização</h1>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">⏱️ Timing &amp; Sincronizaçêo</h1>
 <p class="text-lg text-neutral-400 max-w-3xl">A diferença entre uma cena caótica e uma cena coreografada é o timing. Aqui você aprende a escalonar entradas com <code class="text-purple-400">Sequence from=</code>, criar stagger com <code class="text-purple-400">index * N</code> e sincronizar elementos para que cada um tenha seu momento.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">6</div><div class="text-xs text-neutral-400">Tópicos</div></div>
@@ -143,7 +143,7 @@
 <text x="205" y="185">5</text><line stroke="#4b5563" stroke-width="1.5" x1="210" x2="210" y1="168" y2="173"></line>
 <text x="348" y="185">10</text><line stroke="#4b5563" stroke-width="1.5" x1="360" x2="360" y1="168" y2="173"></line>
 <text x="498" y="185">15</text><line stroke="#4b5563" stroke-width="1.5" x1="510" x2="510" y1="168" y2="173"></line>
-<text x="800" y="185">→ duração total</text>
+<text x="800" y="185">→ duraçêo total</text>
 </g>
 <!-- barras de stagger -->
 <g class="wf-a">
@@ -168,12 +168,12 @@
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">🎬 Sequence from= — o offset de tempo</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">O prop <code class="text-purple-400">from</code> da <code class="text-purple-400">Sequence</code> é simples e poderoso: diz em que frame do vídeo esse bloco começa a existir. Antes desse frame, o componente filho simplesmente não é renderizado. Depois, o frame local começa em zero — como se o relógio reiniciasse para aquele elemento.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">O prop <code class="text-purple-400">from</code> da <code class="text-purple-400">Sequence</code> é simples e poderoso: diz em que frame do vídeo esse bloco começa a existir. Antes desse frame, o componente filho simplesmente nêo é renderizado. Depois, o frame local começa em zero — como se o relógio reiniciasse para aquele elemento.</p>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center"><span class="mr-2">🎯</span> A ideia central</h3>
-<p class="text-neutral-300 mb-4">Dentro de uma Sequence, <code>useCurrentFrame()</code> devolve 0 no frame <code>from</code>, 1 no frame <code>from+1</code>, e assim por diante. Isso significa que animações dentro de Sequences são sempre <strong>relativas ao início delas</strong> — não ao início do vídeo.</p>
+<p class="text-neutral-300 mb-4">Dentro de uma Sequence, <code>useCurrentFrame()</code> devolve 0 no frame <code>from</code>, 1 no frame <code>from+1</code>, e assim por diante. Isso significa que animações dentro de Sequences sêo sempre <strong>relativas ao início delas</strong> — nêo ao início do vídeo.</p>
 <ul class="space-y-2 text-neutral-300">
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">•</span><span>O filho não existe antes do frame <code>from</code> — não é renderizado nem ocupa espaço.</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">•</span><span>O filho nêo existe antes do frame <code>from</code> — nêo é renderizado nem ocupa espaço.</span></li>
 <li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">•</span><span>O frame local dentro da Sequence sempre começa em 0.</span></li>
 <li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">•</span><span>Combinar com <code>durationInFrames</code> limita também o fim da existência.</span></li>
 </ul>
@@ -210,12 +210,12 @@
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Dica prática</h3>
-<p class="text-neutral-300">Arraste a barra de tempo do Remotion Studio para o frame 14 — o Subtitle ainda não existe. Vá para 15 — aparece. Esse controle visual direto é a melhor forma de calibrar seus offsets.</p>
+<p class="text-neutral-300">Arraste a barra de tempo do Remotion Studio para o frame 14 — o Subtitle ainda nêo existe. Vá para 15 — aparece. Esse controle visual direto é a melhor forma de calibrar seus offsets.</p>
 </div>
 <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">from=</div><div class="text-xs text-neutral-400">Delay em frames</div></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Frame local</div><div class="text-xs text-neutral-400">Reinicia em 0</div></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Antes do from</div><div class="text-xs text-neutral-400">Não renderiza</div></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Antes do from</div><div class="text-xs text-neutral-400">Nêo renderiza</div></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Base de</div><div class="text-xs text-neutral-400">Todo stagger</div></div>
 </div>
 </section>
@@ -225,7 +225,7 @@
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">🪜 Stagger com index * N</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">O padrão de stagger é o mais recorrente em listas, menus e grids animados: cada item recebe um <code class="text-purple-400">from</code> baseado no seu índice multiplicado por uma constante N. O resultado é a sensação de "cascata" — os elementos entram um depois do outro de forma natural.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">O padrêo de stagger é o mais recorrente em listas, menus e grids animados: cada item recebe um <code class="text-purple-400">from</code> baseado no seu índice multiplicado por uma constante N. O resultado é a sensaçêo de "cascata" — os elementos entram um depois do outro de forma natural.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
 <h4 class="font-bold text-emerald-400 mb-4">✓ O que FAZER</h4>
@@ -236,10 +236,10 @@
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">✗ O que NÃO fazer</h4>
+<h4 class="font-bold text-red-400 mb-4">✗ O que NêO fazer</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
 <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>N muito grande (&gt;15) faz a lista demorar demais para completar.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Stagger em itens que o espectador não acompanha na ordem.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Stagger em itens que o espectador nêo acompanha na ordem.</span></li>
 <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Esquecer de somar o offset ao <code>from</code> do grupo pai.</span></li>
 </ul>
 </div>
@@ -281,7 +281,7 @@
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">🔗 Sincronizar fim com início — overlap</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">Uma das técnicas mais eficazes de timing é fazer o elemento B começar <em>enquanto</em> o A ainda está saindo. Essa sobreposição intencional elimina o "buraco" de tela vazia e passa a atenção do espectador de forma suave de um elemento para o outro.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">Uma das técnicas mais eficazes de timing é fazer o elemento B começar <em>enquanto</em> o A ainda está saindo. Essa sobreposiçêo intencional elimina o "buraco" de tela vazia e passa a atençêo do espectador de forma suave de um elemento para o outro.</p>
 <!-- Timeline de passos -->
 <div class="space-y-4 mb-6">
 <div class="flex items-start space-x-4">
@@ -295,7 +295,7 @@
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center text-purple-400 font-bold">2</div>
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Defina o overlap desejado</h4>
-<p class="text-neutral-300 text-sm">Tipicamente 8–12 frames. Overlap muito longo cria confusão; muito curto não gera fluidez.</p>
+<p class="text-neutral-300 text-sm">Tipicamente 8–12 frames. Overlap muito longo cria confusêo; muito curto nêo gera fluidez.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -315,7 +315,7 @@
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Dica prática</h3>
-<p class="text-neutral-300">Se o elemento A tem um fade-out animado (opacidade 1→0 nos últimos 10 frames), ative o B exatamente quando A começa esse fade. O espectador percebe a transição mas não sente o corte.</p>
+<p class="text-neutral-300">Se o elemento A tem um fade-out animado (opacidade 1→0 nos últimos 10 frames), ative o B exatamente quando A começa esse fade. O espectador percebe a transiçêo mas nêo sente o corte.</p>
 </div>
 <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Overlap</div><div class="text-xs text-neutral-400">8–12 frames</div></div>
@@ -359,17 +359,17 @@
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
 <h4 class="font-bold text-red-400 mb-4">✗ Problema dos magic numbers</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Mudar uma duração requer caçar e calcular todos os subsequentes.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Mudar uma duraçêo requer caçar e calcular todos os subsequentes.</span></li>
 <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span><code>from={47}</code> — impossível saber de onde veio sem depurar.</span></li>
 <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Bug frequente: dois elementos que deveriam sincronisar ficam dessincronizados.</span></li>
 </ul>
 </div>
 </div>
 <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Padrão</div><div class="text-xs text-neutral-400">Constantes no topo</div></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Padrêo</div><div class="text-xs text-neutral-400">Constantes no topo</div></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Derivar</div><div class="text-xs text-neutral-400">A + B = C</div></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Evitar</div><div class="text-xs text-neutral-400">Números soltos</div></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Ganho</div><div class="text-xs text-neutral-400">Manutenção fácil</div></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Ganho</div><div class="text-xs text-neutral-400">Manutençêo fácil</div></div>
 </div>
 </section>
 <!-- TÓPICO 5 -->
@@ -378,13 +378,13 @@
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">👁️ Evitar tudo no frame 0</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">O erro mais comum de quem começa a combinar elementos é não usar <code class="text-purple-400">from=</code> em nenhum deles — resultado: todos aparecem simultaneamente no frame 0. Para o espectador, é como receber um grito em vez de uma apresentação.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">O erro mais comum de quem começa a combinar elementos é nêo usar <code class="text-purple-400">from=</code> em nenhum deles — resultado: todos aparecem simultaneamente no frame 0. Para o espectador, é como receber um grito em vez de uma apresentaçêo.</p>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">⚠️</span> O que acontece sem timing</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
 <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Título, subtítulo, ícone e lista animam juntos no frame 0 — congestionamento visual.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>O spring de cada elemento compete pela atenção no mesmo instante.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>A hierarquia visual desaparece — o espectador não sabe o que é importante.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>O spring de cada elemento compete pela atençêo no mesmo instante.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>A hierarquia visual desaparece — o espectador nêo sabe o que é importante.</span></li>
 </ul>
 </div>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
@@ -392,8 +392,8 @@
 <p class="text-neutral-300 mb-3">Ordene os elementos por importância e defina um <code>from</code> crescente para cada:</p>
 <ul class="space-y-2 text-neutral-300 text-sm">
 <li class="flex items-start space-x-2"><span class="text-purple-400">1.</span><span>Frame 0: o elemento mais importante (logo, título principal).</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400">2.</span><span>Frame 10–15: elemento de suporte (subtítulo, descrição).</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400">3.</span><span>Frame 20+: elementos secundários (lista, ícones, decoração).</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">2.</span><span>Frame 10–15: elemento de suporte (subtítulo, descriçêo).</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">3.</span><span>Frame 20+: elementos secundários (lista, ícones, decoraçêo).</span></li>
 </ul>
 </div>
 <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
@@ -409,7 +409,7 @@
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">⚡ Timing com spring dentro de Sequence</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">A combinação de Sequence + spring é o padrão de entrada mais natural do Remotion. Como o frame local de cada Sequence começa em 0, o spring "dispara fresquinho" para cada elemento — independentemente de quando a Sequence foi aberta na linha do tempo.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">A combinaçêo de Sequence + spring é o padrêo de entrada mais natural do Remotion. Como o frame local de cada Sequence começa em 0, o spring "dispara fresquinho" para cada elemento — independentemente de quando a Sequence foi aberta na linha do tempo.</p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <div class="flex items-center justify-between mb-3">
 <span class="text-xs font-semibold text-neutral-400 uppercase tracking-wide">Stagger completo com spring</span>
@@ -444,7 +444,7 @@
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Por que isso é poderoso</h3>
-<p class="text-neutral-300">Cada Item é completamente independente — você pode reordenar o array, adicionar ou remover itens, e o stagger se recalcula automaticamente. Não há código que dependa da posição absoluta de nenhum elemento na linha do tempo.</p>
+<p class="text-neutral-300">Cada Item é completamente independente — você pode reordenar o array, adicionar ou remover itens, e o stagger se recalcula automaticamente. Nêo há código que dependa da posiçêo absoluta de nenhum elemento na linha do tempo.</p>
 </div>
 <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Frame local</div><div class="text-xs text-neutral-400">0 em cada entrada</div></div>
@@ -462,11 +462,11 @@
 <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">Stagger index * N</strong><span class="text-neutral-400"> — N = 4–8 frames para cascata natural em listas e grids.</span></div></div>
 <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">Overlap controlado</strong><span class="text-neutral-400"> — iniciar B antes de A terminar elimina tela vazia e cria fluidez.</span></div></div>
 <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">Constantes nomeadas</strong><span class="text-neutral-400"> — nunca magic numbers; derivar offsets a partir das constantes base.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">spring + Sequence</strong><span class="text-neutral-400"> — combinação padrão de entrada escalonada usada em 70% dos templates.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">spring + Sequence</strong><span class="text-neutral-400"> — combinaçêo padrêo de entrada escalonada usada em 70% dos templates.</span></div></div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
 <h3 class="font-semibold text-purple-400 mb-2">Próximo módulo:</h3>
-<p class="text-neutral-300">3.2 — Camadas &amp; Composição Visual: AbsoluteFill empilhado, ordem de camadas e como manter legibilidade.</p>
+<p class="text-neutral-300">3.2 — Camadas &amp; Composiçêo Visual: AbsoluteFill empilhado, ordem de camadas e como manter legibilidade.</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
 <a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">← Voltar para Trilha 3</a>

@@ -90,7 +90,7 @@
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Recursos</span></a>
-<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Combinação</span></a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Combinaçêo</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-amber-400 bg-amber-500/10" href="index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Projetos</span></a>
 <button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
@@ -113,7 +113,7 @@
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full mb-4">MÓDULO 4.1</span>
 <h1 class="text-3xl sm:text-4xl font-bold mb-4">📺 Abertura de Canal</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">Um bumper completo de 10–15 segundos que combina fundo starfield, animação de logo com spring, entrada cinemática de título e transição iris de saída — tudo dentro de um único <code class="text-amber-400">Series</code>.</p>
+<p class="text-lg text-neutral-400 max-w-3xl">Um bumper completo de 10–15 segundos que combina fundo starfield, animaçêo de logo com spring, entrada cinemática de título e transiçêo iris de saída — tudo dentro de um único <code class="text-amber-400">Series</code>.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">6</div><div class="text-xs text-neutral-400">Tópicos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">45</div><div class="text-xs text-neutral-400">Minutos</div></div>
@@ -161,7 +161,7 @@
 <h3 class="text-lg font-semibold text-amber-400 mb-4 flex items-center"><span class="mr-2">🎬</span> As 4 cenas da abertura</h3>
 <ul class="space-y-2 text-neutral-300">
 <li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">1.</span><span><strong>Fundo</strong> — starfield ou gradient-shift rodando do frame 0 até o fim, sempre na camada de baixo.</span></li>
-<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">2.</span><span><strong>Logo</strong> — entra com spring no centro, fica por ~2 s e então recua levemente.</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">2.</span><span><strong>Logo</strong> — entra com spring no centro, fica por ~2 s e entêo recua levemente.</span></li>
 <li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">3.</span><span><strong>Título</strong> — nome do canal e tagline entram em stagger logo após o logo estabilizar.</span></li>
 <li class="flex items-start space-x-2"><span class="text-amber-400 mt-1">4.</span><span><strong>Saída</strong> — iris ou fade-through-black fecha a abertura antes do conteúdo principal.</span></li>
 </ul>
@@ -207,14 +207,14 @@
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">✨ Cena de fundo — starfield e gradient-shift</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">O fundo não entra no Series — ele vive em um <code class="text-amber-400">AbsoluteFill</code> separado que existe por todo o vídeo. O <strong class="text-amber-400">starfield</strong> gera estrelas com <code>random()</code> semeado e as desloca levemente por frame, criando profundidade sem custo de câmera.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">O fundo nêo entra no Series — ele vive em um <code class="text-amber-400">AbsoluteFill</code> separado que existe por todo o vídeo. O <strong class="text-amber-400">starfield</strong> gera estrelas com <code>random()</code> semeado e as desloca levemente por frame, criando profundidade sem custo de câmera.</p>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">🌌</span> Como o starfield funciona</h3>
 <ul class="space-y-2 text-neutral-300">
-<li><strong>random("star-x-N")</strong> — gera posição X determinística para a estrela N</li>
-<li><strong>random("star-y-N")</strong> — posição Y também semeada — sempre igual por frame</li>
+<li><strong>random("star-x-N")</strong> — gera posiçêo X determinística para a estrela N</li>
+<li><strong>random("star-y-N")</strong> — posiçêo Y também semeada — sempre igual por frame</li>
 <li><strong>translateY via interpolate</strong> — estrela desce 20px ao longo do vídeo inteiro</li>
-<li><strong>opacity pulsante</strong> — Math.sin(frame * 0.05 + seed) cria cintilação suave</li>
+<li><strong>opacity pulsante</strong> — Math.sin(frame * 0.05 + seed) cria cintilaçêo suave</li>
 </ul>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
@@ -223,11 +223,11 @@
 <ul class="space-y-3 text-neutral-300 text-sm">
 <li class="flex items-start space-x-2"><span class="text-amber-400">✓</span><span>Usar <code>random()</code> do Remotion com seed — nunca <code>Math.random()</code>.</span></li>
 <li class="flex items-start space-x-2"><span class="text-amber-400">✓</span><span>Deixar o fundo em AbsoluteFill independente do Series.</span></li>
-<li class="flex items-start space-x-2"><span class="text-amber-400">✓</span><span>Manter opacity das estrelas entre 0.3–0.9 para não competir com o logo.</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400">✓</span><span>Manter opacity das estrelas entre 0.3–0.9 para nêo competir com o logo.</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">✗ O que NÃO fazer</h4>
+<h4 class="font-bold text-red-400 mb-4">✗ O que NêO fazer</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
 <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Usar <code>Math.random()</code> — estrelas "piscam" entre frames no render.</span></li>
 <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Colocar o fundo dentro do Series — ele vai desaparecer quando a cena terminar.</span></li>
@@ -239,7 +239,7 @@
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-bold text-sm mb-1">random()</div><div class="text-xs text-neutral-400">Semeado, determinístico</div></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-bold text-sm mb-1">AbsoluteFill</div><div class="text-xs text-neutral-400">z=0, sempre ativo</div></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-bold text-sm mb-1">Paralaxe</div><div class="text-xs text-neutral-400">translateY lento</div></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-bold text-sm mb-1">Cintilação</div><div class="text-xs text-neutral-400">Math.sin + seed</div></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-bold text-sm mb-1">Cintilaçêo</div><div class="text-xs text-neutral-400">Math.sin + seed</div></div>
 </div>
 </section>
 <!-- TÓPICO 3 -->
@@ -273,11 +273,11 @@
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Spring vs interpolate para o logo</h3>
-<p class="text-neutral-300">Use <strong>spring</strong> para a escala e rotação — o overshoot natural do spring dá personalidade. Use <strong>interpolate</strong> com clamp para a opacidade — você precisa de controle exato de quando o logo aparece. A combinação dos dois é o que faz a animação parecer viva.</p>
+<p class="text-neutral-300">Use <strong>spring</strong> para a escala e rotaçêo — o overshoot natural do spring dá personalidade. Use <strong>interpolate</strong> com clamp para a opacidade — você precisa de controle exato de quando o logo aparece. A combinaçêo dos dois é o que faz a animaçêo parecer viva.</p>
 </div>
 <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-bold text-sm mb-1">damping 14</div><div class="text-xs text-neutral-400">Leve overshoot</div></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-bold text-sm mb-1">stiffness 180</div><div class="text-xs text-neutral-400">Animação rápida</div></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-bold text-sm mb-1">stiffness 180</div><div class="text-xs text-neutral-400">Animaçêo rápida</div></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-bold text-sm mb-1">-180° → 0°</div><div class="text-xs text-neutral-400">Meia volta de entrada</div></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-bold text-sm mb-1">Timing</div><div class="text-xs text-neutral-400">~0–30 frames</div></div>
 </div>
@@ -289,7 +289,7 @@
 <h2 class="text-2xl font-bold">🔤 Cena de título — cinematic-title e title-split</h2>
 </div>
 <p class="text-neutral-300 mb-6 leading-relaxed">O título entra logo após o logo estabilizar. <code class="text-amber-400">cinematic-title-intro.tsx</code> usa letter-spacing animado (expand das letras) enquanto <code class="text-amber-400">title-split.tsx</code> divide o texto em duas metades que convergem do centro. O stagger por letra/palavra é o que torna o título visualmente rico.</p>
-<!-- Timeline de construção do título -->
+<!-- Timeline de construçêo do título -->
 <div class="space-y-6 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">1</span></div>
@@ -316,7 +316,7 @@
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">4</span></div>
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Frame 75–90: saída suave</h4>
-<p class="text-neutral-300 text-sm">Opacidade 1→0 nos últimos 15 frames da cena. A transição de saída (iris) começa enquanto o título ainda está saindo — se sobrepõem graciosamente.</p>
+<p class="text-neutral-300 text-sm">Opacidade 1→0 nos últimos 15 frames da cena. A transiçêo de saída (iris) começa enquanto o título ainda está saindo — se sobrepõem graciosamente.</p>
 </div>
 </div>
 </div>
@@ -324,7 +324,7 @@
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-bold text-sm mb-1">Stagger</div><div class="text-xs text-neutral-400">from={i * 2}</div></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-bold text-sm mb-1">Platô</div><div class="text-xs text-neutral-400">~1,3 s visível</div></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-bold text-sm mb-1">Saída</div><div class="text-xs text-neutral-400">15 frames fade-out</div></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-bold text-sm mb-1">Overlap</div><div class="text-xs text-neutral-400">Com transição iris</div></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-bold text-sm mb-1">Overlap</div><div class="text-xs text-neutral-400">Com transiçêo iris</div></div>
 </div>
 </section>
 <!-- TÓPICO 5 -->
@@ -333,7 +333,7 @@
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">🌀 Cena de saída — iris-transition e fade-through-black</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">A transição de saída é o elemento que torna a abertura <em>profissional</em>. <code class="text-amber-400">iris-transition.tsx</code> usa um clip-path circular que se abre ou fecha — saindo do centro ou de um canto. <code class="text-amber-400">fade-through-black.tsx</code> é mais simples: fade para preto antes de chegar ao conteúdo.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">A transiçêo de saída é o elemento que torna a abertura <em>profissional</em>. <code class="text-amber-400">iris-transition.tsx</code> usa um clip-path circular que se abre ou fecha — saindo do centro ou de um canto. <code class="text-amber-400">fade-through-black.tsx</code> é mais simples: fade para preto antes de chegar ao conteúdo.</p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <div class="flex items-center justify-between mb-3">
 <span class="text-xs font-semibold text-neutral-400 uppercase tracking-wide">Iris via clip-path animado</span>
@@ -353,13 +353,13 @@
 }} /&gt;;</pre>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Escolha a transição pelo tom do canal</h3>
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Escolha a transiçêo pelo tom do canal</h3>
 <p class="text-neutral-300">Iris fechando = estilo clássico/cinematográfico. Fade-through-black = limpo e moderno. Para canais de tecnologia, prefira o fade. Para canais de estilo de vida ou cultura, o iris dá mais personalidade.</p>
 </div>
 <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-bold text-sm mb-1">clip-path</div><div class="text-xs text-neutral-400">circle(r px at cx cy)</div></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-bold text-sm mb-1">Diagonal</div><div class="text-xs text-neutral-400">Raio máximo do frame</div></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-bold text-sm mb-1">30 frames</div><div class="text-xs text-neutral-400">Duração da transição</div></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-bold text-sm mb-1">30 frames</div><div class="text-xs text-neutral-400">Duraçêo da transiçêo</div></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-bold text-sm mb-1">Origem</div><div class="text-xs text-neutral-400">center ou logo pos.</div></div>
 </div>
 </section>
@@ -369,14 +369,14 @@
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">🎛️ Montagem final — timing e ritmo</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">Com todas as cenas prontas, o trabalho final é <strong class="text-amber-400">calibrar o ritmo</strong>. Uma abertura de canal deve parecer rápida mas não ansiosa — logo suficiente para reconhecer, título suficiente para ler. A regra prática: nunca menos de 5 s, nunca mais de 15 s.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">Com todas as cenas prontas, o trabalho final é <strong class="text-amber-400">calibrar o ritmo</strong>. Uma abertura de canal deve parecer rápida mas nêo ansiosa — logo suficiente para reconhecer, título suficiente para ler. A regra prática: nunca menos de 5 s, nunca mais de 15 s.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-6">
 <h4 class="font-bold text-amber-400 mb-4">✓ Timing recomendado (30fps)</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
 <li class="flex items-start space-x-2"><span class="text-amber-400">✓</span><span><strong>Logo:</strong> 60 frames (2 s) — tempo de reconhecer a marca.</span></li>
 <li class="flex items-start space-x-2"><span class="text-amber-400">✓</span><span><strong>Título:</strong> 75 frames (2,5 s) — tempo de ler nome + tagline.</span></li>
-<li class="flex items-start space-x-2"><span class="text-amber-400">✓</span><span><strong>Transição:</strong> 30 frames (1 s) — rápida o suficiente para não cansar.</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400">✓</span><span><strong>Transiçêo:</strong> 30 frames (1 s) — rápida o suficiente para nêo cansar.</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
@@ -384,7 +384,7 @@
 <ul class="space-y-3 text-neutral-300 text-sm">
 <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Logo por mais de 3 s antes do título aparecer — parece que travou.</span></li>
 <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Título saindo antes de estar completamente legível — corte brusco.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Transição muito longa — a abertura compete com o próprio conteúdo.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Transiçêo muito longa — a abertura compete com o próprio conteúdo.</span></li>
 </ul>
 </div>
 </div>
@@ -400,12 +400,12 @@
 <div class="bg-gradient-to-br from-amber-900/40 via-dark-800 to-dark-800 rounded-xl border border-amber-500/30 p-8">
 <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">🏁</span> Resumo do Módulo</h2>
 <div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">✓</span><div><strong class="text-white">Series orquestra as cenas</strong><span class="text-neutral-400"> — sem calcular offsets, cada cena declara sua duração.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">✓</span><div><strong class="text-white">Fundo em AbsoluteFill paralelo</strong><span class="text-neutral-400"> — starfield/gradient-shift não entram no Series.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">✓</span><div><strong class="text-white">Spring para o logo</strong><span class="text-neutral-400"> — damping 14, stiffness 180 dão o pop perfeito.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">✓</span><div><strong class="text-white">Series orquestra as cenas</strong><span class="text-neutral-400"> — sem calcular offsets, cada cena declara sua duraçêo.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">✓</span><div><strong class="text-white">Fundo em AbsoluteFill paralelo</strong><span class="text-neutral-400"> — starfield/gradient-shift nêo entram no Series.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">✓</span><div><strong class="text-white">Spring para o logo</strong><span class="text-neutral-400"> — damping 14, stiffness 180 dêo o pop perfeito.</span></div></div>
 <div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">✓</span><div><strong class="text-white">Stagger de letras</strong><span class="text-neutral-400"> — Sequence from={i*2} dentro do componente de título.</span></div></div>
 <div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">✓</span><div><strong class="text-white">Iris via clip-path</strong><span class="text-neutral-400"> — circle(r px at center) com r interpolado de maxR até 0.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">✓</span><div><strong class="text-white">Timing: 5–10 s total</strong><span class="text-neutral-400"> — logo 2 s + título 2,5 s + transição 1 s.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">✓</span><div><strong class="text-white">Timing: 5–10 s total</strong><span class="text-neutral-400"> — logo 2 s + título 2,5 s + transiçêo 1 s.</span></div></div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
 <h3 class="font-semibold text-amber-400 mb-2">Próximo Módulo:</h3>

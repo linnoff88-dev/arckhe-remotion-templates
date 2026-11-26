@@ -235,7 +235,7 @@
 <span class="text-purple-400">const</span> decay = <span class="text-blue-400">interpolate</span>(frame, [<span class="text-amber-400">0</span>, <span class="text-amber-400">25</span>], [<span class="text-amber-400">1</span>, <span class="text-amber-400">0</span>],
   { extrapolateRight: <span class="text-emerald-400">"clamp"</span> });
 
-<span class="text-neutral-500">// canal vermelho: oscilação senoidal × decay</span>
+<span class="text-neutral-500">// canal vermelho: oscilaçêo senoidal × decay</span>
 <span class="text-purple-400">const</span> redOffsetX = Math.<span class="text-blue-400">sin</span>(frame * <span class="text-amber-400">7.3</span>) * <span class="text-amber-400">15</span> * decay;
 <span class="text-purple-400">const</span> blueOffsetX = Math.<span class="text-blue-400">sin</span>(frame * <span class="text-amber-400">9.2</span>) * <span class="text-amber-400">15</span> * decay;
 

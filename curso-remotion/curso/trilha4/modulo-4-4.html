@@ -77,7 +77,7 @@
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Recursos</span></a>
-<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Combinação</span></a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Combinaçêo</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-amber-400 bg-amber-500/10" href="index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Projetos</span></a>
 <button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
@@ -134,7 +134,7 @@
 <!-- subscribe -->
 <g class="wf-a"><rect fill="#1f1604" height="26" rx="7" stroke="#fbbf24" stroke-width="1.4" width="180" x="30" y="8"></rect><text fill="#fde68a" font-size="11" font-weight="600" text-anchor="middle" x="120" y="25">subscribe (z=4, final)</text></g>
 </g>
-<!-- seta combinação -->
+<!-- seta combinaçêo -->
 <path d="M210,104 L300,104" fill="none" marker-end="url(#m44-ah)" opacity="0.65" stroke="#fbbf24" stroke-width="2"></path>
 <!-- frame 9:16 -->
 <rect fill="#1f1604" height="174" rx="12" stroke="#fbbf24" stroke-width="2" width="160" x="306" y="20"></rect>
@@ -155,13 +155,13 @@
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">📐 Formato vertical — 1080×1920 com useVideoConfig</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">O Reel começa na definição da <code class="text-amber-400">Composition</code>: <code>width: 1080, height: 1920</code>. Tudo dentro do componente lê essas dimensões via <code class="text-amber-400">useVideoConfig()</code> para se adaptar — fontes maiores, margens menores, conteúdo centralizado verticalmente no terço superior (onde fica o polegar do usuário).</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">O Reel começa na definiçêo da <code class="text-amber-400">Composition</code>: <code>width: 1080, height: 1920</code>. Tudo dentro do componente lê essas dimensões via <code class="text-amber-400">useVideoConfig()</code> para se adaptar — fontes maiores, margens menores, conteúdo centralizado verticalmente no terço superior (onde fica o polegar do usuário).</p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <div class="flex items-center justify-between mb-3">
 <span class="text-xs font-semibold text-neutral-400 uppercase tracking-wide">Composition vertical + hook</span>
 <span class="text-xs text-neutral-500 font-mono">Root.tsx + Reel.tsx</span>
 </div>
-<pre class="font-mono text-sm text-neutral-300 overflow-x-auto leading-relaxed"><span class="text-neutral-500">// Root.tsx — declaração do formato</span>
+<pre class="font-mono text-sm text-neutral-300 overflow-x-auto leading-relaxed"><span class="text-neutral-500">// Root.tsx — declaraçêo do formato</span>
 &lt;Composition
   id=<span class="text-amber-400">"Reel"</span>
   component={ReelVideo}
@@ -185,14 +185,14 @@
 <ul class="space-y-2 text-neutral-300">
 <li><strong>Terço superior (0–30%):</strong> título e texto principal — área mais visível</li>
 <li><strong>Terço central (30–70%):</strong> visual/imagem — zona de foco do olho</li>
-<li><strong>Terço inferior (70–100%):</strong> CTA e subscribe — zona do polegar, interação</li>
+<li><strong>Terço inferior (70–100%):</strong> CTA e subscribe — zona do polegar, interaçêo</li>
 <li><strong>Fonte mínima:</strong> 60px em 1080px (width * 0.055) — legível em celular pequeno</li>
 </ul>
 </div>
 <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-bold text-sm mb-1">1080×1920</div><div class="text-xs text-neutral-400">Resolução 9:16</div></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-bold text-sm mb-1">1080×1920</div><div class="text-xs text-neutral-400">Resoluçêo 9:16</div></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-bold text-sm mb-1">width*0.055</div><div class="text-xs text-neutral-400">Fonte base escalável</div></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-bold text-sm mb-1">30 s = 900f</div><div class="text-xs text-neutral-400">Duração ideal</div></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-bold text-sm mb-1">30 s = 900f</div><div class="text-xs text-neutral-400">Duraçêo ideal</div></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-bold text-sm mb-1">Terços</div><div class="text-xs text-neutral-400">Layout em 3 zonas</div></div>
 </div>
 </section>
@@ -202,7 +202,7 @@
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">💬 Legenda animada — typewriter e bounce-text</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">85% dos Reels são assistidos sem som. Isso significa que o texto <strong class="text-amber-400">é o áudio</strong> do vídeo. O <code class="text-amber-400">typewriter-subtitle.tsx</code> revela o texto letra por letra, enquanto o <code class="text-amber-400">bounce-text.tsx</code> faz cada palavra entrar com um pequeno pulo — ambos criam a sensação de que alguém está "escrevendo ao vivo".</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">85% dos Reels sêo assistidos sem som. Isso significa que o texto <strong class="text-amber-400">é o áudio</strong> do vídeo. O <code class="text-amber-400">typewriter-subtitle.tsx</code> revela o texto letra por letra, enquanto o <code class="text-amber-400">bounce-text.tsx</code> faz cada palavra entrar com um pequeno pulo — ambos criam a sensaçêo de que alguém está "escrevendo ao vivo".</p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <div class="flex items-center justify-between mb-3">
 <span class="text-xs font-semibold text-neutral-400 uppercase tracking-wide">Typewriter por palavra</span>
@@ -242,12 +242,12 @@
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">⚡ Glitch no destaque — impacto visual nos primeiros frames</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">O algoritmo do Reels mede a retenção dos primeiros 3 segundos. O <strong class="text-amber-400">glitch-text.tsx</strong> cria um efeito de "interferência" na palavra-chave do vídeo: deslocamentos rápidos de cor (channel offset) por 2–4 frames, criando impacto visual que prende o olhar imediatamente.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">O algoritmo do Reels mede a retençêo dos primeiros 3 segundos. O <strong class="text-amber-400">glitch-text.tsx</strong> cria um efeito de "interferência" na palavra-chave do vídeo: deslocamentos rápidos de cor (channel offset) por 2–4 frames, criando impacto visual que prende o olhar imediatamente.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-6">
 <h4 class="font-bold text-amber-400 mb-4">✓ Glitch que funciona</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-amber-400">✓</span><span>Glitch nos primeiros 0–15 frames — prende a atenção antes do scroll.</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400">✓</span><span>Glitch nos primeiros 0–15 frames — prende a atençêo antes do scroll.</span></li>
 <li class="flex items-start space-x-2"><span class="text-amber-400">✓</span><span>Offset pequeno (3–8px) — perceptível sem ser nauseante.</span></li>
 <li class="flex items-start space-x-2"><span class="text-amber-400">✓</span><span>random("glitch-N") com seed — mesmo glitch em todos os renders.</span></li>
 </ul>
@@ -255,7 +255,7 @@
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
 <h4 class="font-bold text-red-400 mb-4">✗ Glitch que afasta</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Glitch em todo o vídeo — cansa e parece bug, não efeito.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Glitch em todo o vídeo — cansa e parece bug, nêo efeito.</span></li>
 <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Offset grande (20px+) — torna o texto ilegível.</span></li>
 <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Math.random() sem seed — texto "piscando" incontrolavelmente no render.</span></li>
 </ul>
@@ -274,7 +274,7 @@
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-amber-500/20 flex items-center justify-center"><span class="text-amber-400 font-bold">2</span></div>
 <div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600">
 <h4 class="font-semibold text-white mb-2">Frame 4–6: glitch residual</h4>
-<p class="text-neutral-300 text-sm">Offset reduz a 1–2px. A "cura" do glitch é tão importante quanto o glitch — a estabilização reforça a palavra como memória.</p>
+<p class="text-neutral-300 text-sm">Offset reduz a 1–2px. A "cura" do glitch é têo importante quanto o glitch — a estabilizaçêo reforça a palavra como memória.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
@@ -298,7 +298,7 @@
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">🎵 Sound-wave visual — ritmo sem áudio</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">O <strong class="text-amber-400">sound-wave.tsx</strong> renderiza uma fileira de barras que oscilam com <code>Math.sin()</code>, simulando uma visualização de áudio. No Reel sem som, esse elemento sinaliza "este vídeo tem energia" — é o equivalente visual de uma batida de música.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">O <strong class="text-amber-400">sound-wave.tsx</strong> renderiza uma fileira de barras que oscilam com <code>Math.sin()</code>, simulando uma visualizaçêo de áudio. No Reel sem som, esse elemento sinaliza "este vídeo tem energia" — é o equivalente visual de uma batida de música.</p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <div class="flex items-center justify-between mb-3">
 <span class="text-xs font-semibold text-neutral-400 uppercase tracking-wide">Barras oscilantes com Math.sin</span>
@@ -312,7 +312,7 @@
   <span class="text-purple-400">const</span> seed = <span class="text-blue-400">random</span>(<span class="text-amber-400">`wave-${i}`</span>); <span class="text-neutral-500">// fase aleatória por barra</span>
   <span class="text-purple-400">const</span> barH = Math.abs(
     Math.sin(frame * <span class="text-amber-400">0.15</span> + seed * Math.PI * <span class="text-amber-400">2</span>)
-  ) * MAX_H + <span class="text-amber-400">4</span>;  <span class="text-neutral-500">// mínimo 4px para não sumir</span>
+  ) * MAX_H + <span class="text-amber-400">4</span>;  <span class="text-neutral-500">// mínimo 4px para nêo sumir</span>
 
   <span class="text-purple-400">return</span> &lt;div key={i} style={{
     width: <span class="text-amber-400">4</span>, height: barH,
@@ -334,13 +334,13 @@
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">🫧 Fundo bokeh — profundidade de campo sintética</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">O <strong class="text-amber-400">bokeh-circles.tsx</strong> gera círculos desfocados flutuando no fundo — o efeito bokeh de câmera real, mas 100% computacional. Cada círculo tem tamanho, posição, opacidade e velocidade vertical aleatórios (semeados), criando profundidade de campo sem câmera física.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">O <strong class="text-amber-400">bokeh-circles.tsx</strong> gera círculos desfocados flutuando no fundo — o efeito bokeh de câmera real, mas 100% computacional. Cada círculo tem tamanho, posiçêo, opacidade e velocidade vertical aleatórios (semeados), criando profundidade de campo sem câmera física.</p>
 <div class="bg-gradient-to-br from-amber-900/30 to-dark-800 rounded-xl border border-amber-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-amber-400 mb-4 flex items-center"><span class="mr-2">🫧</span> Como o bokeh é gerado</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li><strong>Posição:</strong> random("bokeh-x-N") e random("bokeh-y-N") — fixas, determinísticas</li>
+<li><strong>Posiçêo:</strong> random("bokeh-x-N") e random("bokeh-y-N") — fixas, determinísticas</li>
 <li><strong>Tamanho:</strong> random("bokeh-r-N") * 80 + 20 — entre 20 e 100px de raio</li>
-<li><strong>Flutuação:</strong> translateY = -frame * random("bokeh-speed-N") * 0.3 — sobe lentamente</li>
+<li><strong>Flutuaçêo:</strong> translateY = -frame * random("bokeh-speed-N") * 0.3 — sobe lentamente</li>
 <li><strong>Reaparecimento:</strong> quando y &lt; -r, reposicionar para height + r (loop)</li>
 <li><strong>Desfoque:</strong> filter: blur(Npx) — entre 8 e 20px para parecer fora de foco</li>
 </ul>
@@ -358,7 +358,7 @@
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">🔔 Subscribe reminder — CTA nos últimos 5 s</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">O <strong class="text-amber-400">subscribe-reminder.tsx</strong> aparece nos últimos 150 frames (5 s) do Reel — uma animação de sino + texto "Inscreva-se" que não compete com o conteúdo principal, mas está lá quando o espectador está mais engajado (por ter assistido até o fim).</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">O <strong class="text-amber-400">subscribe-reminder.tsx</strong> aparece nos últimos 150 frames (5 s) do Reel — uma animaçêo de sino + texto "Inscreva-se" que nêo compete com o conteúdo principal, mas está lá quando o espectador está mais engajado (por ter assistido até o fim).</p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <div class="flex items-center justify-between mb-3">
 <span class="text-xs font-semibold text-neutral-400 uppercase tracking-wide">Subscribe com timing relativo ao fim</span>
@@ -385,7 +385,7 @@
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Por que o último quinto?</h3>
-<p class="text-neutral-300">Espectadores que chegam até os últimos 5 s do Reel já são "quentes" — aprovaram o conteúdo. Esse é o melhor momento para pedir uma ação. O subscribe antes disso parece spam; depois disso não há tempo para reagir. O timing correto é o que separa CTA eficaz de intrusão.</p>
+<p class="text-neutral-300">Espectadores que chegam até os últimos 5 s do Reel já sêo "quentes" — aprovaram o conteúdo. Esse é o melhor momento para pedir uma açêo. O subscribe antes disso parece spam; depois disso nêo há tempo para reagir. O timing correto é o que separa CTA eficaz de intrusêo.</p>
 </div>
 <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-amber-400 font-bold text-sm mb-1">Timing</div><div class="text-xs text-neutral-400">durationInFrames - 150</div></div>
@@ -408,7 +408,7 @@
 </div>
 <div class="bg-gradient-to-r from-amber-900/30 to-dark-800 rounded-xl border border-amber-500/30 p-6 mb-8">
 <h3 class="font-bold text-amber-400 text-lg mb-3 flex items-center"><span class="mr-2">🎓</span> Você completou a Trilha 4 — e o curso!</h3>
-<p class="text-neutral-300">Você passou pelas 4 trilhas: Fundamentos (T1), Recursos e Templates (T2), Combinação e Composição (T3), e agora Projetos Completos (T4). Com os 81 templates da biblioteca e as técnicas que aprendeu, você está equipado para criar qualquer vídeo programático — de aberturas de canal a Reels virais.</p>
+<p class="text-neutral-300">Você passou pelas 4 trilhas: Fundamentos (T1), Recursos e Templates (T2), Combinaçêo e Composiçêo (T3), e agora Projetos Completos (T4). Com os 81 templates da biblioteca e as técnicas que aprendeu, você está equipado para criar qualquer vídeo programático — de aberturas de canal a Reels virais.</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
 <a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="modulo-4-3.html">← Módulo 4.3</a>

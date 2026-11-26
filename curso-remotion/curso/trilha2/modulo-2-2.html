@@ -76,7 +76,7 @@
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10" href="index.html"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Recursos</span></a>
-<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Combinação</span></a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Combinaçêo</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Projetos</span></a>
 <button class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
@@ -165,10 +165,10 @@
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">📊 Por que SVG puro em vez de Chart.js?</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">Bibliotecas de chart como Chart.js e D3 são projetadas para o browser — elas dependem de DOM, eventos e estado interno. No Remotion, <strong class="text-blue-400">cada frame é calculado de forma independente e determinística</strong>. SVG puro com interpolate é a abordagem correta: o valor de cada elemento visual é uma função direta do frame.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">Bibliotecas de chart como Chart.js e D3 sêo projetadas para o browser — elas dependem de DOM, eventos e estado interno. No Remotion, <strong class="text-blue-400">cada frame é calculado de forma independente e determinística</strong>. SVG puro com interpolate é a abordagem correta: o valor de cada elemento visual é uma funçêo direta do frame.</p>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">🎯</span> O modelo mental dos charts no Remotion</h3>
-<p class="text-neutral-300 mb-3">Cada elemento visual (barra, ponto, arco) tem <strong>uma dimensão que cresce</strong> de acordo com o frame. A fórmula é sempre a mesma:</p>
+<p class="text-neutral-300 mb-3">Cada elemento visual (barra, ponto, arco) tem <strong>uma dimensêo que cresce</strong> de acordo com o frame. A fórmula é sempre a mesma:</p>
 <div class="bg-dark-800/80 rounded-lg p-4 font-mono text-sm text-neutral-300">
 <span class="text-blue-300">const</span> progress = <span class="text-blue-400">interpolate</span>(frame, [startFrame, endFrame], [<span class="text-emerald-400">0</span>, <span class="text-emerald-400">1</span>], {'{'}extrapolateRight: <span class="text-emerald-400">"clamp"</span>{'}'});<br/>
 <span class="text-blue-300">const</span> height = targetHeight * progress; <span class="text-neutral-500">// o SVG usa essa altura</span>
@@ -186,14 +186,14 @@
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
 <h4 class="font-bold text-red-400 mb-4">✗ Chart.js em Remotion: problemas</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Animações internas não sincronizam com o frame do Remotion.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Animações internas nêo sincronizam com o frame do Remotion.</span></li>
 <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Canvas pode render diferente em headless Chrome.</span></li>
 <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Difícil de customizar timing e easing.</span></li>
 </ul>
 </div>
 </div>
 <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Paradigma</div><div class="text-xs text-neutral-400">frame → dimensão</div></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Paradigma</div><div class="text-xs text-neutral-400">frame → dimensêo</div></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Ferramenta</div><div class="text-xs text-neutral-400">SVG + interpolate</div></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Stagger</div><div class="text-xs text-neutral-400">i × delay offset</div></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Sem deps</div><div class="text-xs text-neutral-400">Zero bibliotecas</div></div>
@@ -261,7 +261,7 @@
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold text-xs">Bn</span></div>
 <div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600">
 <h4 class="font-semibold text-white text-sm mb-1">Barra n: inputRange [n×3, n×3+15]</h4>
-<p class="text-neutral-400 text-xs">Padrão universal de stagger para qualquer N barras.</p>
+<p class="text-neutral-400 text-xs">Padrêo universal de stagger para qualquer N barras.</p>
 </div>
 </div>
 </div>
@@ -278,7 +278,7 @@
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">📈 line-chart — strokeDashoffset</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">O gráfico de linha usa a técnica de <strong class="text-blue-400">stroke-dashoffset</strong> para dar a ilusão de uma linha sendo desenhada. O truque: definir <code>stroke-dasharray</code> igual ao comprimento total do path, depois animar <code>dashoffset</code> de comprimento total a zero.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">O gráfico de linha usa a técnica de <strong class="text-blue-400">stroke-dashoffset</strong> para dar a ilusêo de uma linha sendo desenhada. O truque: definir <code>stroke-dasharray</code> igual ao comprimento total do path, depois animar <code>dashoffset</code> de comprimento total a zero.</p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <div class="flex items-center justify-between mb-3">
 <span class="text-xs font-semibold text-neutral-400 uppercase tracking-wide">line-chart — técnica dashoffset</span>
@@ -309,7 +309,7 @@
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> A técnica funciona em qualquer path SVG</h3>
-<p class="text-neutral-300">Não só polyline — qualquer <code>&lt;path&gt;</code>, <code>&lt;circle&gt;</code> com <code>stroke-dasharray</code> pode usar essa técnica. É como você anima bordas circulares (circular-progress), assinaturas cursive e qualquer forma desenhada à mão.</p>
+<p class="text-neutral-300">Nêo só polyline — qualquer <code>&lt;path&gt;</code>, <code>&lt;circle&gt;</code> com <code>stroke-dasharray</code> pode usar essa técnica. É como você anima bordas circulares (circular-progress), assinaturas cursive e qualquer forma desenhada à mêo.</p>
 </div>
 <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Técnica</div><div class="text-xs text-neutral-400">dashoffset → 0</div></div>
@@ -324,10 +324,10 @@
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">🥧 pie-chart &amp; donut-chart — arcos SVG</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed">Pizza e rosca são os charts mais pedidos em vídeos de negócios. A técnica usa <strong class="text-blue-400">SVG arc commands</strong> (<code>A</code>) calculados trigonometricamente a partir das porcentagens de cada fatia. O donut adiciona um círculo branco central para criar o buraco.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">Pizza e rosca sêo os charts mais pedidos em vídeos de negócios. A técnica usa <strong class="text-blue-400">SVG arc commands</strong> (<code>A</code>) calculados trigonometricamente a partir das porcentagens de cada fatia. O donut adiciona um círculo branco central para criar o buraco.</p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <div class="flex items-center justify-between mb-3">
-<span class="text-xs font-semibold text-neutral-400 uppercase tracking-wide">cálculo de fatia — função auxiliar</span>
+<span class="text-xs font-semibold text-neutral-400 uppercase tracking-wide">cálculo de fatia — funçêo auxiliar</span>
 <span class="text-xs text-neutral-500 font-mono">pie-chart helper</span>
 </div>
 <pre class="font-mono text-sm text-neutral-300 overflow-x-auto leading-relaxed"><span class="text-neutral-500">// converte ângulo → ponto no círculo</span>
@@ -353,7 +353,7 @@
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Comando SVG</div><div class="text-xs text-neutral-400">M L A Z</div></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Arc flag</div><div class="text-xs text-neutral-400">&gt;180° = 1</div></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Donut</div><div class="text-xs text-neutral-400">circle no topo</div></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Animação</div><div class="text-xs text-neutral-400">ângulo final × progress</div></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Animaçêo</div><div class="text-xs text-neutral-400">ângulo final × progress</div></div>
 </div>
 </section>
 <!-- TÓPICO 5 -->
@@ -450,7 +450,7 @@
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden mb-6">
 <div class="grid grid-cols-3 bg-dark-700/50 px-4 py-3 border-b border-dark-600 text-xs font-semibold text-neutral-400 uppercase tracking-wide">
-<span>Template</span><span>Descrição</span><span>Técnica SVG</span>
+<span>Template</span><span>Descriçêo</span><span>Técnica SVG</span>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="grid grid-cols-3 px-4 py-3 text-sm hover:bg-dark-700/30 transition-colors">
@@ -514,7 +514,7 @@
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
 <h3 class="font-semibold text-blue-400 mb-2">Próximo módulo:</h3>
-<p class="text-neutral-300">2.3 — Animação de Conteúdo: listas com stagger, card-flip 3D, countdown, partículas e carrossel rotacionando.</p>
+<p class="text-neutral-300">2.3 — Animaçêo de Conteúdo: listas com stagger, card-flip 3D, countdown, partículas e carrossel rotacionando.</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
 <a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="modulo-2-1.html">← Módulo anterior</a>
