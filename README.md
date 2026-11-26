@@ -10,19 +10,19 @@ A collection of 81 free, ready-to-use Remotion templates for creating programmat
 
 ## Curso gratuito (PT-BR)
 
-Um curso completo em portuguêÂªs, no formato INEMA.CLUB, ensina a usar estes templates do zero ê¢â¬â do conceito de _frame_ aos 81 recursos, atêÂ© projetos completos que combinam vêÂ¡rios elementos:
+Um curso completo em portuguêÂªs, no formato ARCKHÉ AI, ensina a usar estes templates do zero ê¢â¬â do conceito de _frame_ aos 81 recursos, atêÂ© projetos completos que combinam vêÂ¡rios elementos:
 
 ê¢Å¾Â¡ê¯Â¸Â **[Acessar o curso](./curso-remotion/index.html)** êÂ· 4 trilhas êÂ· 19 mêÂ³dulos êÂ· 81 templates explicados.
 
-## Onde êÂ© usado (ecossistema INEMA)
+## Onde êÂ© usado (ecossistema ARCKHÉ)
 
-Estes templates sêÂ£o a **biblioteca de componentes de render** do ecossistema de vêÂ­deo INEMA:
+Estes templates sêÂ£o a **biblioteca de componentes de render** do ecossistema de vêÂ­deo ARCKHÉ:
 
-- [**videoprodutor**](https://github.com/inematds/skill-videoprodutor) ê¢â¬â peêÂ§a oficial das **camadas 2 e 3**:
-  Text/Introê¢â âOutro = texto cinêÂ©tico; Charts & Data/Content Animation = ilustraêÂ§êÂ£o de têÂ³pico; Cinematic/Background/Transition = camada cinema.
-- [**video-plan-editor**](https://github.com/inematds/skill-video-plan-editor) ê¢â¬â render nativo Remotion (roadmap):
-  archetypes por beat/`role` (`hook`ê¢â âIntro/Title, `point`ê¢â âText/Charts, `broll`ê¢â âImage/Cinematic, `cta`ê¢â âEnd Card).
-- [**pixflow**](https://github.com/inematds/pixflow) ê¢â¬â par complementar: o PixFlow faz o fundo cinema (parallax 2.5D), estes templates fazem o texto/dados por cima (mesmo motor Remotion).
+- [**videoprodutor**](https://github.com/linnoff88-dev/skill-videoprodutor) ê¢â¬â peêÂ§a oficial das **camadas 2 e 3**:
+  Text/Introê¢â âOutro = texto cinêÂ©tico; Charts & Data/Content Animation = ilustraêÂ§êÂ£o de têÂ³pico; CARCKHÉtic/Background/Transition = camada cARCKHÉ.
+- [**video-plan-editor**](https://github.com/linnoff88-dev/skill-video-plan-editor) ê¢â¬â render nativo Remotion (roadmap):
+  archetypes por beat/`role` (`hook`ê¢â âIntro/Title, `point`ê¢â âText/Charts, `broll`ê¢â âImage/CARCKHÉtic, `cta`ê¢â âEnd Card).
+- [**pixflow**](https://github.com/linnoff88-dev/pixflow) ê¢â¬â par complementar: o PixFlow faz o fundo cARCKHÉ (parallax 2.5D), estes templates fazem o texto/dados por cima (mesmo motor Remotion).
 - Skills `remotion` / `remotion-best-practices` ê¢â¬â aproveitam os 81 templates como **referêÂªncia** idiomêÂ¡tica.
 
 ## Live Demos
@@ -83,7 +83,7 @@ See all templates in action at [reactvideoeditor.com/remotion-templates](https:/
 | Pixel Transition | `pixel-transition.tsx` | Pixelated grid reveal |
 | Starfield | `starfield.tsx` | Flying-through-space star effect |
 
-### Cinematic (9)
+### CARCKHÉtic (9)
 | Template | File | Description |
 |----------|------|-------------|
 | Camera Shake | `camera-shake.tsx` | Decaying shake for impact moments |
@@ -126,7 +126,7 @@ See all templates in action at [reactvideoeditor.com/remotion-templates](https:/
 | Template | File | Description |
 |----------|------|-------------|
 | Chapter Title | `chapter-title.tsx` | Chapter number with extending lines |
-| Cinematic Title Intro | `cinematic-title-intro.tsx` | Title spring-in with growing underline |
+| CARCKHÉtic Title Intro | `cARCKHÉtic-title-intro.tsx` | Title spring-in with growing underline |
 | Countdown Intro | `countdown-intro.tsx` | Ring countdown 3-2-1-GO |
 | Credits Roll | `credits-roll.tsx` | Scrolling movie-style credits |
 | End Card | `end-card.tsx` | Outro with subscribe CTA |

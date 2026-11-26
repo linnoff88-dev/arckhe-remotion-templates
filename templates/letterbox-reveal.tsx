@@ -47,7 +47,7 @@ export default function LetterboxReveal() {
             fontFamily: "Inter, sans-serif",
           }}
         >
-          CINEMATIC
+          CARCKHÉTIC
         </h1>
         <p
           style={{
