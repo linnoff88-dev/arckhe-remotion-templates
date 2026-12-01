@@ -1,31 +1,25 @@
-**Idiomas:** [Português](README.pt.md)
+[![arckhe-remotion-templates — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-remotion-templates/)
 
-ï»¿# Remotion Templates by RVE
+# Remotion Templates by RVE
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
-
-
-A collection of 81 free, ready-to-use Remotion templates for creating programmatic videos with React. Each template is a self-contained React component that uses Remotion hooks (`useCurrentFrame`, `interpolate`, `spring`, `useVideoConfig`) ê¢â¬â no CSS keyframes or external animation libraries.
+A collection of 81 free, ready-to-use Remotion templates for creating programmatic videos with React. Each template is a self-contained React component that uses Remotion hooks (`useCurrentFrame`, `interpolate`, `spring`, `useVideoConfig`) — no CSS keyframes or external animation libraries.
 
 ## Curso gratuito (PT-BR)
 
-Um curso completo em portuguêÂªs, no formato ARCKHÉ AI, ensina a usar estes templates do zero ê¢â¬â do conceito de _frame_ aos 81 recursos, atêÂ© projetos completos que combinam vêÂ¡rios elementos:
+Um curso completo em português, no formato ARCKHÉ AI, ensina a usar estes templates do zero — do conceito de _frame_ aos 81 recursos, até projetos completos que combinam vários elementos:
 
-ê¢Å¾Â¡ê¯Â¸Â **[Acessar o curso](./curso-remotion/index.html)** êÂ· 4 trilhas êÂ· 19 mêÂ³dulos êÂ· 81 templates explicados.
+➡️ **[Acessar o curso](./curso-remotion/index.html)** · 4 trilhas · 19 módulos · 81 templates explicados.
 
-## Onde êÂ© usado (ecossistema ARCKHÉ)
+## Onde é usado (ecossistema ARCKHÉ AI)
 
-Estes templates sêÂ£o a **biblioteca de componentes de render** do ecossistema de vêÂ­deo ARCKHÉ:
+Estes templates são a **biblioteca de componentes de render** do ecossistema de vídeo ARCKHÉ AI:
 
-- [**videoprodutor**](https://github.com/linnoff88-dev/skill-videoprodutor) ê¢â¬â peêÂ§a oficial das **camadas 2 e 3**:
-  Text/Introê¢â âOutro = texto cinêÂ©tico; Charts & Data/Content Animation = ilustraêÂ§êÂ£o de têÂ³pico; CARCKHÉtic/Background/Transition = camada cARCKHÉ.
-- [**video-plan-editor**](https://github.com/linnoff88-dev/skill-video-plan-editor) ê¢â¬â render nativo Remotion (roadmap):
-  archetypes por beat/`role` (`hook`ê¢â âIntro/Title, `point`ê¢â âText/Charts, `broll`ê¢â âImage/CARCKHÉtic, `cta`ê¢â âEnd Card).
-- [**pixflow**](https://github.com/linnoff88-dev/pixflow) ê¢â¬â par complementar: o PixFlow faz o fundo cARCKHÉ (parallax 2.5D), estes templates fazem o texto/dados por cima (mesmo motor Remotion).
-- Skills `remotion` / `remotion-best-practices` ê¢â¬â aproveitam os 81 templates como **referêÂªncia** idiomêÂ¡tica.
+- [**videoprodutor**](https://github.com/linnoff88-dev/skill-videoprodutor) — peça oficial das **camadas 2 e 3**:
+  Text/Intro→Outro = texto cinético; Charts & Data/Content Animation = ilustração de tópico; Carckhetic/Background/Transition = camada carckhe.
+- [**video-plan-editor**](https://github.com/linnoff88-dev/skill-video-plan-editor) — render nativo Remotion (roadmap):
+  archetypes por beat/`role` (`hook`→Intro/Title, `point`→Text/Charts, `broll`→Image/Carckhetic, `cta`→End Card).
+- [**pixflow**](https://github.com/linnoff88-dev/pixflow) — par complementar: o PixFlow faz o fundo carckhe (parallax 2.5D), estes templates fazem o texto/dados por cima (mesmo motor Remotion).
+- Skills `remotion` / `remotion-best-practices` — aproveitam os 81 templates como **referência** idiomática.
 
 ## Live Demos
 
@@ -85,7 +79,7 @@ See all templates in action at [reactvideoeditor.com/remotion-templates](https:/
 | Pixel Transition | `pixel-transition.tsx` | Pixelated grid reveal |
 | Starfield | `starfield.tsx` | Flying-through-space star effect |
 
-### CARCKHÉtic (9)
+### Carckhetic (9)
 | Template | File | Description |
 |----------|------|-------------|
 | Camera Shake | `camera-shake.tsx` | Decaying shake for impact moments |
@@ -128,7 +122,7 @@ See all templates in action at [reactvideoeditor.com/remotion-templates](https:/
 | Template | File | Description |
 |----------|------|-------------|
 | Chapter Title | `chapter-title.tsx` | Chapter number with extending lines |
-| CARCKHÉtic Title Intro | `cARCKHÉtic-title-intro.tsx` | Title spring-in with growing underline |
+| Carckhetic Title Intro | `carckhetic-title-intro.tsx` | Title spring-in with growing underline |
 | Countdown Intro | `countdown-intro.tsx` | Ring countdown 3-2-1-GO |
 | Credits Roll | `credits-roll.tsx` | Scrolling movie-style credits |
 | End Card | `end-card.tsx` | Outro with subscribe CTA |
@@ -178,10 +172,3 @@ Contributions are welcome! If you have ideas for new templates or improvements t
 ## License
 
 All templates in this repository are available under the MIT License. You can use them in personal and commercial projects, but attribution is appreciated where applicable.
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
