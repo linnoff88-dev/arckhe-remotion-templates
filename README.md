@@ -14,11 +14,11 @@ Um curso completo em português, no formato ARCKHÉ AI, ensina a usar estes temp
 
 Estes templates são a **biblioteca de componentes de render** do ecossistema de vídeo ARCKHÉ AI:
 
-- [**videoprodutor**](https://github.com/linnoff88-dev/skill-videoprodutor) — peça oficial das **camadas 2 e 3**:
+- [**videoprodutor**](https://github.com/linnoff88-dev/arckhe-skill-videoprodutor) — peça oficial das **camadas 2 e 3**:
   Text/Intro→Outro = texto cinético; Charts & Data/Content Animation = ilustração de tópico; Carckhetic/Background/Transition = camada carckhe.
-- [**video-plan-editor**](https://github.com/linnoff88-dev/skill-video-plan-editor) — render nativo Remotion (roadmap):
+- [**video-plan-editor**](https://github.com/linnoff88-dev/arckhe-skill-video-plan-editor) — render nativo Remotion (roadmap):
   archetypes por beat/`role` (`hook`→Intro/Title, `point`→Text/Charts, `broll`→Image/Carckhetic, `cta`→End Card).
-- [**pixflow**](https://github.com/linnoff88-dev/pixflow) — par complementar: o PixFlow faz o fundo carckhe (parallax 2.5D), estes templates fazem o texto/dados por cima (mesmo motor Remotion).
+- [**pixflow**](https://github.com/linnoff88-dev/arckhe-pixflow) — par complementar: o PixFlow faz o fundo carckhe (parallax 2.5D), estes templates fazem o texto/dados por cima (mesmo motor Remotion).
 - Skills `remotion` / `remotion-best-practices` — aproveitam os 81 templates como **referência** idiomática.
 
 ## Live Demos
