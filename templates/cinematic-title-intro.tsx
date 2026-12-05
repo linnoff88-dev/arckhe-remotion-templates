@@ -18,7 +18,7 @@ import {
   useVideoConfig,
 } from "remotion";
 
-export default function CARCKHÉticTitleIntro() {
+export default function CinematicTitleIntro() {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
@@ -100,7 +100,7 @@ export default function CARCKHÉticTitleIntro() {
           letterSpacing: "0.1em",
         }}
       >
-        A CARCKHÉtic Experience
+        A Cinematic Experience
       </p>
     </div>
   );

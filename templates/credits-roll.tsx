@@ -9,7 +9,7 @@ export default function CreditsRoll() {
   const credits = [
     { role: "Director", name: "Jane Smith" },
     { role: "Producer", name: "John Doe" },
-    { role: "CARCKHÉtographer", name: "Emily Chen" },
+    { role: "Cinematographer", name: "Emily Chen" },
     { role: "Editor", name: "Michael Park" },
     { role: "Sound Design", name: "Sarah Johnson" },
     { role: "Music", name: "David Kim" },
